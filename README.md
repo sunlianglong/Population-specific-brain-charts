@@ -42,6 +42,8 @@ Details regarding the quality control procedures can be found in our previous pu
 - Model_BOOT
   - Contains the models generated via bootstrapping. For each phenotype, 1,000 bootstrap-sampled models were fitted.
 
+All preprocessing and GAMLSS modeling were benchmarked on a high-performance computing cluster using a single CPU core. The preprocessing of one subject required approximately 16 hours, and the fitting of a single phenotype with the GAMLSS model took about 30 minutes. The computing node was equipped with 56 cores (Intel® Xeon® Gold 6258R Processor @ 2.7 GHz), 192 GB RAM, and an InfiniBand interconnect (100 Gbps, DDR4).
+
 
 #### Reference
 [1] Sun, L., et al. Human lifespan changes in the brain’s functional connectome. *Nat Neurosci* **28**, 891–901 (2025).
