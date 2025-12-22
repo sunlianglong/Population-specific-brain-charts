@@ -3,7 +3,9 @@
 E-mail: lianglongsun@mail.bnu.edu.cn
 
 
-This repository provides code and data that support the findings of the article entitled "Population-specific brain charts reveal Chinese-Western differences in neurodevelopmental trajectories" by Sun et al. (https://www.biorxiv.org/content/10.1101/2025.06.17.659820v1.full)
+>> This repository provides code and data that support the findings of the article entitled "Population-specific brain charts reveal Chinese-Western differences in neurodevelopmental trajectories" by Sun et al. (https://www.biorxiv.org/content/10.1101/2025.06.17.659820v1.full)
+
+> All preprocessing and GAMLSS modeling were benchmarked on a high-performance computing cluster using a single CPU core. The preprocessing of one subject required approximately 16 hours, and the fitting of a single phenotype with the GAMLSS model took about 30 minutes. The computing node was equipped with 56 cores (Intel® Xeon® Gold 6258R Processor @ 2.7 GHz), 192 GB RAM, and an InfiniBand interconnect (100 Gbps, DDR4).
 
 
 ### **Code**
@@ -23,8 +25,6 @@ Details regarding the quality control procedures can be found in our previous pu
   - R v4.2.0 (https://www.r-project.org)
   - GAMLSS package v5.4-3 (https://www.gamlss.com/)
   - Brain chart modelling framework (https://github.com/brainchart/Lifespan)
-
-> All preprocessing and GAMLSS modeling were benchmarked on a high-performance computing cluster using a single CPU core. The preprocessing of one subject required approximately 16 hours, and the fitting of a single phenotype with the GAMLSS model took about 30 minutes. The computing node was equipped with 56 cores (Intel® Xeon® Gold 6258R Processor @ 2.7 GHz), 192 GB RAM, and an InfiniBand interconnect (100 Gbps, DDR4).
 
 #### **4. Visualization**
 - R v4.2.0 (https://www.r-project.org)
