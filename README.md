@@ -42,7 +42,7 @@ All preprocessing and GAMLSS modeling were benchmarked on a high-performance com
 
 
 ### **Data Resource** 
-  - Contains the pretrained Chinese-specific lifespan normative models for all 296 structural phenotypes.
+  - The pretrained Chinese-specific lifespan normative models for all 296 structural phenotypes.
 
 ### **Tutorial for Estimating Individual Deviation Scores on New Data**
 
@@ -50,10 +50,7 @@ In our study, we employed an alternative transfer framework proposed by Bethlehe
 
 Because this approach only re-estimates the random offsets at the study level—without retraining the entire normative model—it significantly reduces computational burden and enhances practical applicability in real-world research settings. However, we caution against applying this method to small datasets. As emphasized in Bethlehem et al., the reliability of the transfer procedure stabilizes when the number of healthy individuals used for refitting exceeds 100 participants.
 
-Here, we provide this tutorial (using *total intracranial volume* as an example) to guide researchers in applying our Chinese-specific lifespan normative model to estimate individual deviation scores for both Chinese healthy individuals and clinical populations. The associated code is adapted from https://github.com/sunlianglong/Population-specific-brain-charts
-. This model and tutorial are intended solely for academic research purposes.
-
-
+Here, we provide this tutorial (using *total intracranial volume* as an example) to guide researchers in applying our Chinese-specific lifespan normative model to estimate individual deviation scores for both Chinese healthy individuals and clinical populations. The associated code is adapted from https://github.com/sunlianglong/Population-specific-brain-charts. This model and tutorial are intended solely for academic research purposes.
 
 
 #### **1. Prepare the Data**
