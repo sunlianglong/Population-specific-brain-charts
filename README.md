@@ -2,7 +2,11 @@
 
 E-mail: lianglongsun@mail.bnu.edu.cn
 
+<<<<<<< HEAD
 This repository provides code and data that support the findings of the article entitled "Population-specific brain charts reveal Chinese-Western differences in neurodevelopmental trajectories" by Sun et al. (https://www.biorxiv.org/content/10.1101/2025.06.17.659820v1.full)
+=======
+This repository provides code and source data that support the findings of the article entitled "Population-specific brain charts reveal Chinese-Western differences in neurodevelopmental trajectories" by Sun et al., (2025) bioRxiv, https://www.biorxiv.org/content/10.1101/2025.06.17.659820v1
+>>>>>>> 5d271caeaa35b4d4083e7a4fe7945ec202528088
 
 
 ### **Code**
@@ -38,6 +42,8 @@ Details regarding the quality control procedures can be found in our previous pu
 
 ### **Data Resource** 
   - Contains the pretrained Chinese-specific lifespan normative models for all 296 structural phenotypes.
+
+All preprocessing and GAMLSS modeling were benchmarked on a high-performance computing cluster using a single CPU core. The preprocessing of one subject required approximately 16 hours, and the fitting of a single phenotype with the GAMLSS model took about 30 minutes. The computing node was equipped with 56 cores (Intel® Xeon® Gold 6258R Processor @ 2.7 GHz), 192 GB RAM, and an InfiniBand interconnect (100 Gbps, DDR4).
 
 
 ### **Tutorial for Estimating Individual Deviation Scores on New Data**
