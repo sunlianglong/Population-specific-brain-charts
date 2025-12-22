@@ -5,10 +5,6 @@ E-mail: lianglongsun@mail.bnu.edu.cn
 
 This repository provides code and data that support the findings of the article entitled "**Population-specific brain charts reveal Chinese-Western differences in neurodevelopmental trajectories**" by Sun et al. (https://www.biorxiv.org/content/10.1101/2025.06.17.659820v1.full)
 
-
-> All preprocessing and GAMLSS modeling were benchmarked on a high-performance computing cluster using a single CPU core. The preprocessing of one subject required approximately 16 hours, and the fitting of a single phenotype with the GAMLSS model took about 30 minutes. The computing node was equipped with 56 cores (Intel® Xeon® Gold 6258R Processor @ 2.7 GHz), 192 GB RAM, and an InfiniBand interconnect (100 Gbps, DDR4).
-
-
 ### **Code**
 #### **1. Quality control**
 Details regarding the quality control procedures can be found in our previous publication: [Sun et al., 2025](https://www.nature.com/articles/s41593-025-01907-4) <sup>[1]</sup>.
@@ -40,6 +36,10 @@ Details regarding the quality control procedures can be found in our previous pu
   - Displays the data distribution mapped onto the Desikan-Killiany (DK) atlas.
 - Figure-Plot_Subcortical_Atlas.r
   - Displays the data distribution mapped onto the subcortical atlas.
+
+
+All preprocessing and GAMLSS modeling were benchmarked on a high-performance computing cluster using a single CPU core. The preprocessing of one subject required approximately 16 hours, and the fitting of a single phenotype with the GAMLSS model took about 30 minutes. The computing node was equipped with 56 cores (Intel® Xeon® Gold 6258R Processor @ 2.7 GHz), 192 GB RAM, and an InfiniBand interconnect (100 Gbps, DDR4).
+
 
 ### **Data Resource** 
   - Contains the pretrained Chinese-specific lifespan normative models for all 296 structural phenotypes.
