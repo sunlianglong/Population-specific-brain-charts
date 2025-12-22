@@ -23,6 +23,9 @@ Details regarding the quality control procedures can be found in our previous pu
   - R v4.2.0 (https://www.r-project.org)
   - GAMLSS package v5.4-3 (https://www.gamlss.com/)
   - Brain chart modelling framework (https://github.com/brainchart/Lifespan)
+
+> All preprocessing and GAMLSS modeling were benchmarked on a high-performance computing cluster using a single CPU core. The preprocessing of one subject required approximately 16 hours, and the fitting of a single phenotype with the GAMLSS model took about 30 minutes. The computing node was equipped with 56 cores (Intel® Xeon® Gold 6258R Processor @ 2.7 GHz), 192 GB RAM, and an InfiniBand interconnect (100 Gbps, DDR4).
+
 #### **4. Visualization**
 - R v4.2.0 (https://www.r-project.org)
 - ggplot2 package v3.4.2 (https://ggplot2.tidyverse.org/)
@@ -39,9 +42,6 @@ Details regarding the quality control procedures can be found in our previous pu
 
 ### **Data Resource** 
   - Contains the pretrained Chinese-specific lifespan normative models for all 296 structural phenotypes.
-
-All preprocessing and GAMLSS modeling were benchmarked on a high-performance computing cluster using a single CPU core. The preprocessing of one subject required approximately 16 hours, and the fitting of a single phenotype with the GAMLSS model took about 30 minutes. The computing node was equipped with 56 cores (Intel® Xeon® Gold 6258R Processor @ 2.7 GHz), 192 GB RAM, and an InfiniBand interconnect (100 Gbps, DDR4).
-
 
 ### **Tutorial for Estimating Individual Deviation Scores on New Data**
 
