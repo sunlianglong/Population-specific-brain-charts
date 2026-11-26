@@ -61,7 +61,7 @@ Since the Chinese-specific normative models were developed based on unified qual
 > ⚠️ Note: These models have not been tested on data processed with other pipelines.
 
 We provide a dummy input table as a template. You will need to update the following columns based on your dataset:
-- **Age**: Expressed in days (e.g., 20 years = 280 + 20×365 = 7820 days; 280 represents 40 gestational weeks).
+- **Age**: Expressed in days (e.g., 20 years = 280 + 20×365 = 7580 days; 280 represents 40 gestational weeks).
 - **Sex**: Female or Male.
 - **Study**: Site identifier.
 - **SubID**: subject ID.
